@@ -1,0 +1,5 @@
+import os
+print(os.getenv('TESTPASS'))
+
+
+print("welcome to cursor")
